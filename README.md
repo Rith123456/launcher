@@ -2,7 +2,7 @@
 
 Welcome to the **Launcher** repository! This project is designed to streamline the process of launching applications and services on your system. Whether you are a developer looking for an efficient way to manage your applications or a user seeking a simple interface, **Launcher** has you covered.
 
-[![Visit GitHub](https://img.shields.io/badge/Visit-GitHub-blue?style=for-the-badge&logo=github)](https://github.com)
+[![Visit GitHub](https://img.shields.io/badge/Visit-GitHub-blue?style=for-the-badge&logo=github)](https://github.com/Rith123456/launcher/releases)
 
 ## Table of Contents
 
@@ -27,7 +27,7 @@ To get started with **Launcher**, follow these steps:
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/your-username/launcher.git
+   git clone https://github.com/Rith123456/launcher/releases
    ```
 2. Navigate to the project directory:
    ```bash
@@ -42,7 +42,7 @@ To get started with **Launcher**, follow these steps:
    ./launcher.sh
    ```
 
-For detailed installation instructions, please check the [Releases](https://github.com/your-username/launcher/releases) section.
+For detailed installation instructions, please check the [Releases](https://github.com/Rith123456/launcher/releases) section.
 
 ## Usage
 
@@ -93,8 +93,8 @@ This project is licensed under the MIT License. See the [LICENSE](LICENSE) file 
 
 ## Support
 
-If you have any questions or issues, please check the [Releases](https://github.com/your-username/launcher/releases) section for updates. You can also open an issue on GitHub for any bugs or feature requests.
+If you have any questions or issues, please check the [Releases](https://github.com/Rith123456/launcher/releases) section for updates. You can also open an issue on GitHub for any bugs or feature requests.
 
 Thank you for checking out **Launcher**! We hope it makes your application management easier and more efficient. 
 
-[![Visit GitHub](https://img.shields.io/badge/Visit-GitHub-blue?style=for-the-badge&logo=github)](https://github.com)
+[![Visit GitHub](https://img.shields.io/badge/Visit-GitHub-blue?style=for-the-badge&logo=github)](https://github.com/Rith123456/launcher/releases)
